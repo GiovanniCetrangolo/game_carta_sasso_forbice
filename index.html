@@ -1,0 +1,58 @@
+<!-- @format -->
+
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sasso Carta Forbice</title>
+
+    <script src="https://kit.fontawesome.com/53a724d75e.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <div class="scores">
+        <p>
+          Giocatore:
+          <span id="result_player"><strong>0</strong></span>
+        </p>
+
+        <p>
+          Computer:
+          <span id="result_computer"><strong>0</strong></span>
+        </p>
+      </div>
+
+      <div class="buttons">
+        <button id="scissor" type="button" aria-label="Forbice">
+          <i class="fa-solid fa-hand-scissors" aria-hidden="true"></i>
+        </button>
+
+        <button id="rock" type="button" aria-label="Sasso">
+          <i class="fa-solid fa-hand-back-fist" aria-hidden="true"></i>
+        </button>
+
+        <button id="paper" type="button" aria-label="Carta">
+          <i class="fa-solid fa-hand" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="results">
+        <p>
+          Hai scelto:
+          <span id="player_choice"></span>
+        </p>
+
+        <p>
+          Il computer ha scelto:
+          <span id="computer_choice"></span>
+        </p>
+
+        <p class="result"></p>
+      </div>
+    </main>
+  </body>
+</html>
